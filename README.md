@@ -1,0 +1,1 @@
+Email subscription form, with poper user information retrieval.
